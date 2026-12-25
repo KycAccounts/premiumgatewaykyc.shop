@@ -1,0 +1,1 @@
+import{o as e}from"./useStore-BI3_Wmfo.js";import{h as t}from"./index-oiynWnE0.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};
